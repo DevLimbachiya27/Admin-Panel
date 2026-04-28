@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%- include('../partials/head') %>
+</head>
+<body>
+    <div class="container-fluid position-relative d-flex p-0">
+        <%- include('../partials/spinner') %>
+        <%- include('../partials/sidebar') %>
+        <div class="content">
+            <%- include('../partials/navbar') %>
+            <div class="container-fluid pt-4 px-4">
+                <div class="row g-4">
+                    <div class="col-sm-12 col-xl-6">
+                        <div class="bg-secondary rounded h-100 p-4">
+                            <h6 class="mb-4">Default Buttons</h6>
+                            <button type="button" class="btn btn-primary m-2">Primary</button>
+                            <button type="button" class="btn btn-secondary m-2">Secondary</button>
+                            <button type="button" class="btn btn-success m-2">Success</button>
+                            <button type="button" class="btn btn-danger m-2">Danger</button>
+                            <button type="button" class="btn btn-warning m-2">Warning</button>
+                            <button type="button" class="btn btn-info m-2">Info</button>
+                            <button type="button" class="btn btn-light m-2">Light</button>
+                            <button type="button" class="btn btn-dark m-2">Dark</button>
+                            <button type="button" class="btn btn-link m-2">Link</button>
+                        </div>
+                    </div>
+                    <div class="col-sm-12 col-xl-6">
+                        <div class="bg-secondary rounded h-100 p-4">
+                            <h6 class="mb-4">Outline Buttons</h6>
+                            <button type="button" class="btn btn-outline-primary m-2">Primary</button>
+                            <button type="button" class="btn btn-outline-secondary m-2">Secondary</button>
+                            <button type="button" class="btn btn-outline-success m-2">Success</button>
+                            <button type="button" class="btn btn-outline-danger m-2">Danger</button>
+                            <button type="button" class="btn btn-outline-warning m-2">Warning</button>
+                            <button type="button" class="btn btn-outline-info m-2">Info</button>
+                            <button type="button" class="btn btn-outline-light m-2">Light</button>
+                            <button type="button" class="btn btn-outline-dark m-2">Dark</button>
+                        </div>
+                    </div>
+                    <div class="col-sm-12 col-xl-6">
+                        <div class="bg-secondary rounded h-100 p-4">
+                            <h6 class="mb-4">Rounded Buttons</h6>
+                            <button type="button" class="btn btn-primary rounded-pill m-2">Primary</button>
+                            <button type="button" class="btn btn-secondary rounded-pill m-2">Secondary</button>
+                            <button type="button" class="btn btn-success rounded-pill m-2">Success</button>
+                            <button type="button" class="btn btn-danger rounded-pill m-2">Danger</button>
+                            <button type="button" class="btn btn-warning rounded-pill m-2">Warning</button>
+                            <button type="button" class="btn btn-info rounded-pill m-2">Info</button>
+                        </div>
+                    </div>
+                    <div class="col-sm-12 col-xl-6">
+                        <div class="bg-secondary rounded h-100 p-4">
+                            <h6 class="mb-4">Button Sizes</h6>
+                            <button type="button" class="btn btn-primary btn-lg m-2">Large</button>
+                            <button type="button" class="btn btn-primary m-2">Default</button>
+                            <button type="button" class="btn btn-primary btn-sm m-2">Small</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <%- include('../partials/footer') %>
+        </div>
+        <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+    </div>
+    <%- include('../partials/scripts') %>
+</body>
+</html>
